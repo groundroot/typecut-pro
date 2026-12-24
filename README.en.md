@@ -90,11 +90,6 @@ Automatically finds and removes the gaps between phrases. **Cut strength (gentle
 
 When analysis finishes, the same window turns into the **transcript editor** in place — no separate window. Read the transcript, delete what you don't need, and **that span is cut from the timeline**. Your words are never rewritten, and every edit is undoable with **⌘Z**.
 
-<p align="center">
-  <img src="docs/screenshots/en/transcript-editor.png" width="820" alt="Transcript editor — transcript, preview, waveform, AI agent" />
-  <br><sub>Transcript editor — the <b>transcript</b> on the left, the <b>video viewer</b> (live captions) in the middle, the <b>AI Agent / Captions &amp; Output</b> tabs on the right, and the <b>waveform</b> below.</sub>
-</p>
-
 - **Like a document** — drag to select, click to play from there, **double-click to fix a word in place**. Readable paragraphs per sentence, plus **Reading view** (large type) and **Full view**.
 - **Delete = cut** — deleted spans are cut from the exported timeline (captions untouched), and playback **skips them automatically**.
 - **One-click cleanup** — Silence Cut and Filler Cut buttons for the whole transcript.
@@ -104,11 +99,6 @@ When analysis finishes, the same window turns into the **transcript editor** in 
 #### 💬 Caption view — polish caption by caption (CapCut style)
 
 Prefer working with caption cards instead of prose? Switch to Caption View in the toolbar.
-
-<p align="center">
-  <img src="docs/screenshots/en/caption-cards.png" width="820" alt="Caption card editing view" />
-  <br><sub>Caption view — numbered, timecoded cards. Adjust <b>caption length and 2-line mode</b> right from the toolbar.</sub>
-</p>
 
 - **One card = one caption** exactly as it will export, numbered so the flow is easy to scan.
 - **⌫ at the start of a caption** merges it with the previous one. **⌘Enter** splits at the cursor. Arrow keys move between cards.
@@ -133,18 +123,8 @@ Hand the editing to the AI in the **AI** tab on the right of the Transcript Edit
 
 - **Live preview** — adjust font size, caption length, **2-line captions**, and position with instant feedback. The input project's **aspect ratio (16:9/9:16) is auto-detected**, and 9:16 shows **YouTube · Instagram · TikTok safe-zone guides**.
 
-<p align="center">
-  <img src="docs/screenshots/en/subtitle-tuner.png" width="700" alt="Subtitle style tuner — live preview with sliders" />
-  <br><sub>Subtitle Style — what you see in the preview matches <b>Final Cut's actual render 1:1</b>. Slider changes apply instantly.</sub>
-</p>
-
 - **No title swapping, ever** — with other tools, swapping the title style in FCP resets durations and wrecks the timeline. TypeCut Pro **generates captions with your chosen title's native values from the start**, so that never happens. **FCP 12.3 Subtitle titles + the Subtitles role** are supported too (select all, batch edit).
 - **Your own titles, as-is** — **drag a Final Cut title in, or pick one from the "Choose…" list**, and captions are generated in that title. Installed titles (built-in + third-party) are auto-scanned, with a cache so the list opens instantly.
-
-<p align="center">
-  <img src="docs/screenshots/en/title-picker.png" width="700" alt="Final Cut title picker — installed titles list" />
-  <br><sub>Final Cut Title › Choose… — search and pick anything from built-in titles to your third-party installs.</sub>
-</p>
 
 - **Mixed frame rates are safe** — a 30p project with 29.97fps sources still aligns captions exactly on media frames (no warnings).
 
@@ -172,11 +152,6 @@ Hand the editing to the AI in the **AI** tab on the right of the Transcript Edit
 <p align="center">
   <img src="docs/screenshots/en/progress.png" width="820" alt="Progress screen — stage-by-stage status and time remaining" />
   <br><sub>Running — stage-by-stage progress with <b>time remaining</b>, plus a live timecode clock.</sub>
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/en/result.png" width="820" alt="Bottom result bar — result file and re-export/edit options" />
-  <br><sub>Bottom result bar — no screen change needed: keep editing the transcript right there, or drag the result <b>straight into Final Cut</b>. Tweak options and <b>Re-export</b> in seconds without re-analysis, right from here.</sub>
 </p>
 
 > Depending on options you'll get **① the original timeline + captions**, and/or **② a silence-cut / edited timeline + captions**.
