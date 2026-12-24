@@ -152,8 +152,6 @@ Hand the editing to the AI in the **AI** tab on the right of the Transcript Edit
 
 | Option | What it does |
 |---|---|
-| **Speaker diarization** | Gives each speaker a different-colored role (no two speakers in one caption). **Pin the speaker count to auto / 2 / 3 / 4** to prevent over-splitting. |
-| **High-precision diarization** | For panels and interviews with crosstalk. An overlap-aware model (pyannote) separates **even simultaneous speech per speaker** (HuggingFace token required, set in Settings). |
 | **Group into a storyline** | Outputs caption titles as **one connected storyline** — easy to move and manage as a unit. Works on the silence-cut version too. |
 | **Filler cut** | Removes stranded "uh / um" fillers and coughs. **Mild / medium / strong** — from pure fillers up to discourse markers. |
 | **Custom vocabulary** | Register names, brands, and jargon that ASR keeps mishearing; captions are normalized to the correct word. Review window before applying; **export/import** the dictionary. **Fix a word straight from the Transcript Editor** too. |

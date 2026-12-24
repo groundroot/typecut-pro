@@ -174,12 +174,9 @@ figcaption{font-size:.82rem;color:var(--faint);margin-top:18px}
 .route .on{background:var(--led);border-color:var(--led);color:#160a04}
 .route i{flex:1;min-width:20px;height:1px;background:var(--line-2)}
 .cell-fix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
-.pair,.spk{display:flex;gap:6px;margin-top:26px;font-size:.8rem;font-weight:600}
+.pair{display:flex;gap:6px;margin-top:26px;font-size:.8rem;font-weight:600}
 .pair span{padding:8px 12px;border-radius:8px;border:1px solid var(--line-2);color:var(--muted);min-width:0}
 .pair .on{background:var(--led);border-color:var(--led);color:#160a04}
-.spk span{padding:8px 10px;border-radius:6px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.spk .s1{background:rgba(244,239,232,.09);border:1px solid rgba(244,239,232,.34);color:var(--text)}
-.spk .s2{background:var(--led-soft);border:1px solid rgba(255,106,43,.55);color:#ffd9c7}
 .fix{list-style:none;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;font-size:.92rem}
 .fix li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--line)}
 .fix li:last-child{border-bottom:0}
