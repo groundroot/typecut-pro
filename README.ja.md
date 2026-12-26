@@ -26,8 +26,6 @@
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%E4%BB%A5%E9%99%8D%E5%B0%82%E7%94%A8-F05138?logo=apple&logoColor=white" alt="Apple Silicon専用" />
   <img src="https://img.shields.io/badge/Final%20Cut%20Pro-11.1.1%20%C2%B7%2012.2–12.3-8E44AD" alt="Final Cut Pro 11.1.1 · 12.2–12.3" />
   <img src="https://img.shields.io/badge/AI-%E3%82%AA%E3%83%B3%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E5%84%AA%E5%85%88-2E7D32" alt="オンデバイス優先AI" />
-  <img src="https://img.shields.io/github/v/release/groundroot/typecut-pro?label=beta&color=1E6FD9" alt="最新バージョン" />
-  <img src="https://img.shields.io/github/downloads/groundroot/typecut-pro/total?label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&color=555" alt="総ダウンロード数" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-666666" alt="License: Proprietary" /></a>
 </p>
 
@@ -44,9 +42,9 @@
 話の合間の沈黙をひとつずつ切り取り、字幕を手入力し、不要な部分を選り分けていた時間を、
 **TypeCut Proが肩代わりします。** 結果はいつでも**新しいプロジェクト**として返ってくるので、元のプロジェクトはそのままです。
 
-## ダウンロード
+## 近日公開
 
-👉 **[Releases](../../releases)** ページから最新のDMGを入手してください。インストール後は、**アプリ内の「今すぐアップデート」ボタン**で以降のバージョンをそのまま受け取れます。
+公開に向けて準備を進めています。公開まで、ベータ版のダウンロードは停止しています。
 
 > ℹ️ **アプリのUIは英語・韓国語対応です**（日本語UIはまだ対応していません）。このページのスクリーンショットはすべて英語UIの画面です。
 
