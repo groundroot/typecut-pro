@@ -25,7 +25,6 @@
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20or%20later-F05138?logo=apple&logoColor=white" alt="Apple Silicon only" />
   <img src="https://img.shields.io/badge/Final%20Cut%20Pro-12.2–12.3-8E44AD" alt="Final Cut Pro 12.2–12.3" />
   <img src="https://img.shields.io/badge/AI-on--device%20first-2E7D32" alt="On-device first AI" />
-  <img src="https://img.shields.io/github/v/release/groundroot/typecut-pro?label=beta&color=1E6FD9" alt="Latest release" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-666666" alt="License: Proprietary" /></a>
 </p>
 
@@ -40,9 +39,9 @@
 
 Anyone editing <b>talk-heavy long-form</b> in Final Cut Pro — interviews, lectures, sermons, podcasts, YouTube. The hours you spent cutting silence one gap at a time and typing captions by hand — **TypeCut Pro does that for you.** Results always come back as a **new project**, so your original stays untouched.
 
-## Download
+## Coming soon
 
-👉 Grab the latest DMG from **[Releases](../../releases)**. After installing, the **"Update Now" button inside the app** fetches every later version for you.
+We are getting ready to launch. The beta download is closed until then.
 
 | Requirements | |
 |---|---|

@@ -26,8 +26,6 @@
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20이상%20전용-F05138?logo=apple&logoColor=white" alt="Apple Silicon 전용" />
   <img src="https://img.shields.io/badge/Final%20Cut%20Pro-11.1.1%20%C2%B7%2012.2–12.3-8E44AD" alt="Final Cut Pro 11.1.1 · 12.2–12.3" />
   <img src="https://img.shields.io/badge/AI-온디바이스%20우선-2E7D32" alt="온디바이스 우선 AI" />
-  <img src="https://img.shields.io/github/v/release/groundroot/typecut-pro?label=beta&color=1E6FD9" alt="최신 버전" />
-  <img src="https://img.shields.io/github/downloads/groundroot/typecut-pro/total?label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&color=555" alt="총 다운로드" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-666666" alt="License: Proprietary" /></a>
 </p>
 
@@ -44,9 +42,9 @@
 말 사이의 침묵을 일일이 자르고, 자막을 손으로 치고, 필요 없는 부분을 골라내던 그 시간을
 **TypeCut Pro가 대신합니다.** 결과는 언제나 **새 프로젝트**로 돌려받으니 원본은 그대로예요.
 
-## 다운로드
+## 곧 출시
 
-👉 **[Releases](../../releases)** 페이지에서 최신 DMG를 받으세요. 설치 후에는 **앱 안의 "지금 업데이트"** 버튼으로 이후 버전을 바로 받을 수 있습니다.
+출시를 준비하고 있습니다. 출시 전까지 베타 내려받기는 닫아 둡니다.
 
 | 요구 사항 | |
 |---|---|
